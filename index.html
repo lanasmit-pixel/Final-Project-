@@ -20,19 +20,25 @@
 
     <section class="intro-card" aria-labelledby="page-title">
       <div class="rainbow-stripe" aria-hidden="true"></div>
-      <div class="intro-topline"><span class="course-mark"> <i aria-hidden="true">·</i> </span><span class="edition">ANN ARBOR, MI</span></div>
+      <div class="intro-topline"><span class="edition">ANN ARBOR, MI <i aria-hidden="true">·</i> STUDENTS &amp; NEIGHBORS</span><button id="tour-button" class="tour-button" type="button"><span aria-hidden="true">▶</span> How it works</button></div>
       <h1 id="page-title">What Is Being Built <span>in My Neighborhood?</span></h1>
       <p class="intro-copy">See what’s proposed nearby, what the records say, and where to learn more. No planning degree required.</p>
       <form id="search-form" class="search-form" role="search">
-        <label class="visually-hidden" for="address-search">Search an Ann Arbor address</label>
+        <label class="visually-hidden" for="address-search">Search an Ann Arbor address or project name</label>
         <span class="search-icon" aria-hidden="true">⌕</span>
-        <input id="address-search" name="address" type="search" placeholder="Try an Ann Arbor address" autocomplete="street-address">
+        <input id="address-search" name="address" type="search" placeholder="Try an address or project name" autocomplete="street-address">
         <button class="search-button" type="submit">Search</button>
       </form>
       <p id="search-message" class="search-message" aria-live="polite"></p>
-      <div class="area-wrap">
-        <label for="area-filter">Explore an area</label>
-        <select id="area-filter" aria-label="Filter projects by neighborhood"><option value="all">All of Ann Arbor</option></select>
+      <div class="filter-group">
+        <div class="area-wrap">
+          <label for="area-filter">Explore an area</label>
+          <select id="area-filter"><option value="all">All areas</option></select>
+        </div>
+        <div class="area-wrap">
+          <label for="stage-filter">Project stage</label>
+          <select id="stage-filter"><option value="all">All stages</option></select>
+        </div>
       </div>
       <div class="legend-wrap">
         <div class="legend-heading"><span>Project type</span><span class="legend-note">Color is not approval</span></div>
