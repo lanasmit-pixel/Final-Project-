@@ -1,0 +1,3438 @@
+[
+  {
+    "id": "the-adeline",
+    "name": "The Adeline (350 S. Fifth Ave)",
+    "area": "Downtown / Main Street",
+    "address": "350 S. Fifth Ave, Ann Arbor",
+    "lat": 42.2788,
+    "lng": -83.7468,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Affordable housing",
+    "status": "Under construction",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Ann Arbor Housing Commission + Related Midwest",
+    "size": "20 stories · 330 units",
+    "summary": "A 20-story tower of 330 affordable apartments on the former YMCA lot, with ground-floor retail and an expanded Blake Transit Center next door.",
+    "plain_language": "Every apartment here is income-restricted, aimed at households earning roughly 30% to 80% of the area median income, and 110 units are set aside for the lowest-income families. It replaces affordable rooms lost when the old YMCA was torn down. Move-ins are targeted for fall 2028.",
+    "notice_text": "",
+    "existing": {
+      "use": "Former YMCA site, used as a surface parking lot",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "20-story affordable housing tower with retail",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2026-01",
+        "label": "City Council approved development agreement"
+      },
+      {
+        "date": "2026-05",
+        "label": "State brownfield incentives approved"
+      },
+      {
+        "date": "2026-10",
+        "label": "Groundbreaking"
+      },
+      {
+        "date": "2028 (fall)",
+        "label": "Target move-in"
+      }
+    ],
+    "documents": [
+      {
+        "title": "City of Ann Arbor project page",
+        "url": "https://www.a2gov.org/housing-commission/development-of-city-owned-properties-as-affordable-housing/350-s-fifth-ave/"
+      },
+      {
+        "title": "EGLE grant announcement",
+        "url": "https://www.michigan.gov/egle/newsroom/press-releases/2026/06/24/egle-grant-will-help-bring-330-new-affordable-housing-units-to-downtown-ann-arbor"
+      },
+      {
+        "title": "Groundbreaking (REjournals)",
+        "url": "https://rejournals.com/related-midwest-breaks-ground-330-unit-affordable-housing-community-in-downtown-ann-arbor/"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "library-lane",
+    "name": "New Downtown Library + Housing (Library Lot)",
+    "area": "Downtown / Main Street",
+    "address": "Library Lane / 343 S. Fifth Ave, Ann Arbor",
+    "lat": 42.2794,
+    "lng": -83.7462,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Mixed-use",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Ann Arbor District Library (development team to be selected)",
+    "size": "Library, housing above, public open space",
+    "summary": "The surface of the Library Lane parking structure will become a new downtown library with housing above it and public open space.",
+    "plain_language": "Voters approved selling the air rights over the Library Lot to the library for $1 in August 2025, and City Council finalized the sale agreement in April 2026. The library will pick a development team to build housing on top. Nothing is under construction yet, and move-in is still years away.",
+    "notice_text": "",
+    "existing": {
+      "use": "Surface parking and plaza on top of an underground garage",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "New central library with housing above and open space",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-08",
+        "label": "Voters approved Proposals A and B"
+      },
+      {
+        "date": "2026-04",
+        "label": "City Council approved sale agreement"
+      },
+      {
+        "date": "TBD",
+        "label": "Developer selection and design"
+      }
+    ],
+    "documents": [
+      {
+        "title": "City of Ann Arbor announcement",
+        "url": "https://www.a2gov.org/news/posts/city-of-ann-arbor-and-ann-arbor-district-library-finalize-agreement-for-new-downtown-library-housing-and-public-space/"
+      },
+      {
+        "title": "WEMU coverage",
+        "url": "https://www.wemu.org/wemu-news/2026-04-22/city-of-ann-arbor-and-aadl-finalize-deal-for-new-downtown-library-and-housing-project"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "klines-lot",
+    "name": "Kline's Lot Towers (309 S. Ashley)",
+    "area": "Downtown / Main Street",
+    "address": "309 S. Ashley St, Ann Arbor",
+    "lat": 42.2795,
+    "lng": -83.7497,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Luxury apartments",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Private developer (city land sale)",
+    "size": "Phase 1: 17 stories · 281 apartments; 450+ total",
+    "summary": "A city-owned parking lot just off Main Street is being sold for market-rate towers. Phase one is a 17-story building with 281 luxury-branded apartments and ground-floor retail.",
+    "plain_language": "This one is tagged luxury because the developer's own plans describe the apartments as luxury-branded. The project as a whole would add more than 450 apartments plus street-level shops. City Council unanimously approved the land sale in September 2026, though some nearby businesses had asked for a delay.",
+    "notice_text": "",
+    "existing": {
+      "use": "City-owned surface parking lot",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "High-rise market-rate apartments with ground-floor retail",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-09",
+        "label": "Council authorized sale negotiations"
+      },
+      {
+        "date": "2026-09",
+        "label": "Council approved land sale"
+      },
+      {
+        "date": "TBD",
+        "label": "Site plan and construction"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor project page",
+        "url": "https://engage.a2gov.org/309-s-ashley-klines-lot"
+      },
+      {
+        "title": "WEMU: Council approves sale",
+        "url": "https://www.wemu.org/wemu-news/2026-09-09/ann-arbor-city-council-approves-sale-of-klines-lot-for-housing"
+      },
+      {
+        "title": "Ann Arbor SPARK overview",
+        "url": "https://annarborusa.org/news/5-economic-development-projects-to-watch-in-ann-arbor/"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "315-w-huron",
+    "name": "315 W. Huron",
+    "area": "Downtown / Main Street",
+    "address": "315 W. Huron St, Ann Arbor",
+    "lat": 42.281,
+    "lng": -83.7503,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Private developer",
+    "size": "10 stories · 285 units",
+    "summary": "A 10-story apartment building across from the Delonis Center, with 285 apartments not aimed at students, a lower-level coffee shop and a rooftop bar.",
+    "plain_language": "The site was rezoned to a planned unit development (PUD), a custom zoning deal that allows a taller building in exchange for specific commitments. Some residents objected, but Council approved the rezoning and site plan in August 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "Several small buildings and lots at Huron & First",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "10-story apartments with coffee shop and rooftop bar",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "D2 (Downtown Interface)",
+      "proposed_change": "PUD (Planned Unit Development)"
+    },
+    "dates": [
+      {
+        "date": "2026-06",
+        "label": "Planning Commission approval"
+      },
+      {
+        "date": "2026-07",
+        "label": "Council first reading"
+      },
+      {
+        "date": "2026-08",
+        "label": "Council final approval"
+      }
+    ],
+    "documents": [
+      {
+        "title": "WEMU: Planning Commission approval",
+        "url": "https://www.wemu.org/wemu-news/2026-06-03/ann-arbor-planning-commission-approves-new-apartments-on-west-huron-st"
+      },
+      {
+        "title": "City Council legislation (Legistar)",
+        "url": "https://a2gov.legistar.com/gateway.aspx/matter.aspx?key=38862"
+      },
+      {
+        "title": "WEMU: Council approval",
+        "url": "https://www.wemu.org/wemu-news/2026-08-07/ann-arbor-city-council-gives-approval-to-downtown-housing-development"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "415-w-washington",
+    "name": "415 W. Washington",
+    "area": "Downtown / Main Street",
+    "address": "415 W. Washington St, Ann Arbor",
+    "lat": 42.28,
+    "lng": -83.753,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "BaseBld (city land sale)",
+    "size": "About 100 homes in two phases",
+    "summary": "A 2.75-acre city-owned site west of downtown where the city is considering a plan for about 100 homes built in two phases.",
+    "plain_language": "The old buildings here were demolished, though the historic chimney is being kept. The site is being used as a staging area for a sewer project through 2026. The city has authorized finalizing a sale to the developer, so homes won't start until after that.",
+    "notice_text": "",
+    "existing": {
+      "use": "Vacant former city site, used as construction staging",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "About 100 multifamily homes",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-09",
+        "label": "Council authorized finalizing the sale"
+      },
+      {
+        "date": "2026",
+        "label": "Sewer-project staging on site"
+      },
+      {
+        "date": "TBD",
+        "label": "Construction"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor project page",
+        "url": "https://engage.a2gov.org/415-w-washing-st-development"
+      },
+      {
+        "title": "City of Ann Arbor site history",
+        "url": "https://www.a2gov.org/planning/415-west-washington"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "metropolitan-south-u",
+    "name": "The Metropolitan on South U",
+    "area": "Central Campus / State St / South U",
+    "address": "1208 S. University Ave, Ann Arbor",
+    "lat": 42.2746,
+    "lng": -83.7334,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Student housing",
+    "status": "Under construction",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Landmark Properties + Manulife",
+    "size": "18 stories · 259 units · 950+ beds",
+    "summary": "An 18-story student tower replacing the Galleria Mall, with more than 950 beds and about 5,000 sq ft of ground-floor retail.",
+    "plain_language": "This is a high-end, fully furnished student building, with a pool, a rooftop lounge, and a fitness center. It's aimed at the 2027–28 school year. Ground-floor retail was kept after early concerns about losing the Galleria's shops.",
+    "notice_text": "",
+    "existing": {
+      "use": "Former Galleria Mall (demolished)",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "18-story student apartments with retail",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2024-08",
+        "label": "Planning Commission approval"
+      },
+      {
+        "date": "2025-12",
+        "label": "Construction started"
+      },
+      {
+        "date": "2027 (fall)",
+        "label": "Target opening"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Construction start (REjournals)",
+        "url": "https://rejournals.com/landmark-properties-manulife-investment-management-start-construction-on-259-unit-student-housing-community-in-ann-arbor/"
+      },
+      {
+        "title": "Developer announcement",
+        "url": "https://www.landmarkproperties.com/landmark-properties-acquires-galleria-mall-in-ann-arbor-michigan/"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "chapter-ann-arbor",
+    "name": "Chapter Ann Arbor",
+    "area": "Central Campus / State St / South U",
+    "address": "1201-1213 S. University Ave, Ann Arbor",
+    "lat": 42.275,
+    "lng": -83.7328,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Student housing",
+    "status": "Under construction",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "CRG + Shapack Partners",
+    "size": "19 stories · 183 units · 625 beds",
+    "summary": "A 19-story, fully furnished student high-rise one block from Central Campus.",
+    "plain_language": "Studios through five-bedroom units with shared amenities like a gym, sauna and study lounges. The developers closed on financing in 2025 and are targeting renters for the 2027–28 school year.",
+    "notice_text": "",
+    "existing": {
+      "use": "Older commercial buildings on South U",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "19-story student apartments",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-03",
+        "label": "Planning Commission approval"
+      },
+      {
+        "date": "2025-08",
+        "label": "Planned construction start"
+      },
+      {
+        "date": "2027 (fall)",
+        "label": "Target opening"
+      }
+    ],
+    "documents": [
+      {
+        "title": "ClickOnDetroit",
+        "url": "https://www.clickondetroit.com/news/local/2025/07/03/19-story-apartment-building-planned-to-open-near-university-of-michigan-campus-by-2027"
+      },
+      {
+        "title": "Multi-Housing News",
+        "url": "https://www.multihousingnews.com/crg-shapack-to-kick-off-student-project/"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "rambler-711-church",
+    "name": "Rambler Ann Arbor (711 Church St)",
+    "area": "Central Campus / State St / South U",
+    "address": "711 Church St, Ann Arbor",
+    "lat": 42.2738,
+    "lng": -83.7344,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Student housing",
+    "status": "Under construction",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "LV Collective",
+    "size": "273 units · ~485,000 sq ft",
+    "summary": "A large student high-rise across from campus with 273 apartments ranging from studios to six-bedrooms.",
+    "plain_language": "Four older buildings were demolished for this tower. It's under construction and listed for completion in 2027.",
+    "notice_text": "",
+    "existing": {
+      "use": "Four older houses/apartment buildings (demolished)",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Student high-rise",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2024-12",
+        "label": "Developer closed on project, ground broken"
+      },
+      {
+        "date": "2027",
+        "label": "Expected completion"
+      }
+    ],
+    "documents": [
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2024-12-06/developer-seals-deal-on-u-ms-rambler-student-housing-project"
+      },
+      {
+        "title": "CTBUH Skyscraper Center",
+        "url": "https://www.skyscrapercenter.com/building/701-church/49580"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "church-willard",
+    "name": "Church & Willard Tower",
+    "area": "Central Campus / State St / South U",
+    "address": "Church St & Willard St, Ann Arbor",
+    "lat": 42.2742,
+    "lng": -83.7336,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Student housing",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Core Spaces",
+    "size": "19 stories · 198 units · 771 beds",
+    "summary": "A 19-story student tower next to the Forest Avenue parking garage. It has no on-site car parking, a 126-stall bike room, and an art wall facing the alley.",
+    "plain_language": "Building without parking is unusual. Residents are expected to walk, bike or take the bus. The Planning Commission approved it in 2025. We could not confirm whether construction has started.",
+    "notice_text": "",
+    "existing": {
+      "use": "Existing low-rise buildings",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "19-story student apartments, no car parking",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-05",
+        "label": "Planning Commission approval"
+      },
+      {
+        "date": "TBD",
+        "label": "Construction"
+      }
+    ],
+    "documents": [
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2025-05-21/ann-arbor-planning-commission-approves-new-high-rise-housing-complex"
+      },
+      {
+        "title": "Power Construction project page",
+        "url": "https://www.powerconstruction.net/projects/student-housing-construction/hub-campus-church-street"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "the-dean",
+    "name": "The Dean",
+    "area": "Central Campus / State St / South U",
+    "address": "558 S. Fifth Ave (E. Madison between 4th & 5th), Ann Arbor",
+    "lat": 42.273,
+    "lng": -83.747,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "GMH Communities (ESG Architecture)",
+    "size": "14 stories · about 240 units",
+    "summary": "A 14-story apartment tower across from the Michigan Marching Band's Elbel Field, in the city's new Midtown overlay area.",
+    "plain_language": "Some neighbors opposed it because it would change the scale of the block. Planning commissioners said more housing is needed. Council rezoned the site in March 2026. After the developer added another parcel, a bigger version of about 240 units was recommended in August 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "Ten parcels of houses and light industrial",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "14-story apartments with two parking levels",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R4C and M1",
+      "proposed_change": "D1 Downtown Core with conditions"
+    },
+    "dates": [
+      {
+        "date": "2026-03",
+        "label": "Council approved rezoning"
+      },
+      {
+        "date": "2026-08",
+        "label": "Planning Commission recommended revised plan"
+      }
+    ],
+    "documents": [
+      {
+        "title": "WEMU: rezoning",
+        "url": "https://www.wemu.org/wemu-news/2026-03-03/ann-arbor-city-council-approves-rezoning-for-the-dean-project"
+      },
+      {
+        "title": "WEMU: revised plan",
+        "url": "https://www.wemu.org/wemu-news/2026-08-20/ann-arbor-planning-commission-approves-changes-to-the-dean-housing-high-rise"
+      },
+      {
+        "title": "City approval notice",
+        "url": "https://www.a2gov.org/media/sitjyzfj/ord-26-06-approval-notice.pdf"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "wolverine-village",
+    "name": "Wolverine Village (U-M)",
+    "area": "Central Campus / State St / South U",
+    "address": "E. Hoover Ave & Hill St (former Elbel Field), Ann Arbor",
+    "lat": 42.2705,
+    "lng": -83.7428,
+    "location_note": "Pin placed at approximate site location",
+    "type": "University / institutional",
+    "status": "Recently completed",
+    "outside_city": false,
+    "university_project": true,
+    "developer": "University of Michigan + American Campus Communities",
+    "size": "5 residence halls · 2,300 beds · dining hall",
+    "summary": "U-M's new $631 million residence-hall complex for first-year and returning students, built on the former Elbel Field.",
+    "plain_language": "It's the first Central Campus dorm built for first-year students since 1963. Phase 1 has five halls and a dining hall, scheduled to open fall 2026. Because U-M is a public university, it doesn't need city zoning approval, which is why it never went before the city's Planning Commission.",
+    "notice_text": "",
+    "existing": {
+      "use": "Former Elbel Field (band practice field)",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Five residence halls and a dining hall",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2023-02",
+        "label": "Regents approved schematic design"
+      },
+      {
+        "date": "2023 (summer)",
+        "label": "Construction started"
+      },
+      {
+        "date": "2026 (fall)",
+        "label": "Phase 1 opening"
+      }
+    ],
+    "documents": [
+      {
+        "title": "U-M Housing: Wolverine Village",
+        "url": "https://housing.umich.edu/?p=42740609"
+      },
+      {
+        "title": "U-M construction overview",
+        "url": "https://michigannow.vpcomm.umich.edu/2025/08/a-look-at-construction-projects-as-fall-semester-starts/"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "southtown",
+    "name": "SouthTown",
+    "area": "Central Campus / State St / South U",
+    "address": "1601 S. State St, Ann Arbor",
+    "lat": 42.2624,
+    "lng": -83.7398,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Mixed-use",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Private developer",
+    "size": "8 stories · 216 apartments + office/retail",
+    "summary": "An eight-story, all-electric mass-timber building near Michigan Stadium with 216 apartments plus office, retail and community space.",
+    "plain_language": "It replaces 38 older units on the block of State, Henry, White and Stimson. Council approved it unanimously in 2023. It's billed as Michigan's first tall mass-timber building. We could not confirm whether construction has started.",
+    "notice_text": "",
+    "existing": {
+      "use": "38 older apartments in 10 buildings",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "8-story mixed-use mass-timber building",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2023-09",
+        "label": "City Council approval"
+      },
+      {
+        "date": "TBD",
+        "label": "Construction"
+      }
+    ],
+    "documents": [
+      {
+        "title": "CBS Detroit",
+        "url": "https://cbsnews.com/detroit/news/ann-arbor-city-council-approves-southtown-development-near-michigan-stadium"
+      },
+      {
+        "title": "Concentrate Media",
+        "url": "https://concentratemedia.com/?p=15994"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "dunbar-tower",
+    "name": "Dunbar Tower",
+    "area": "Kerrytown / Lower Town / North Side",
+    "address": "121 Catherine St, Ann Arbor",
+    "lat": 42.2836,
+    "lng": -83.7466,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Affordable housing",
+    "status": "Recently completed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Ann Arbor Housing Commission + Avalon Housing",
+    "size": "63 apartments",
+    "summary": "A new 100% affordable building in Kerrytown. Some units are reserved for people experiencing homelessness, with support services on site.",
+    "plain_language": "This is an example of the city building affordable housing on its own land. The first tenants moved in in February 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "Now open",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "63 affordable apartments",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2026-02",
+        "label": "First tenants moved in"
+      }
+    ],
+    "documents": [
+      {
+        "title": "City of Ann Arbor: Dunbar Tower",
+        "url": "https://www.a2gov.org/housing-commission/development-of-city-owned-properties-as-affordable-housing/dunbar-tower/"
+      },
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2025-12-30/avalon-housing-looking-toward-a-productive-2026"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "broadway-park-west-park",
+    "name": "Broadway Park West (park & pavilion)",
+    "area": "Kerrytown / Lower Town / North Side",
+    "address": "841 Broadway St, Ann Arbor",
+    "lat": 42.2893,
+    "lng": -83.7413,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Parks & open space",
+    "status": "Under construction",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Lower Town Riverfront Conservancy + Roxbury Group",
+    "size": "7-acre riverfront park",
+    "summary": "A new 7-acre public park on the Huron River at the site of an old coal-gas plant. It opened in 2025, and a year-round event pavilion is the next phase.",
+    "plain_language": "The park is open now and connects downtown to the Border-to-Border Trail. Phase 2, an 8,000 sq ft pavilion, was scheduled to start construction in early 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "Open riverfront park",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Park plus a year-round event pavilion",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-09",
+        "label": "Park opened"
+      },
+      {
+        "date": "2026 (early)",
+        "label": "Phase 2 pavilion construction"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Roxbury Group project page",
+        "url": "https://roxburygroup.com/broadway-park-west/"
+      },
+      {
+        "title": "Engage Ann Arbor: 841 Broadway",
+        "url": "https://engage.a2gov.org/841-broadway-development"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "broadway-park-west-homes",
+    "name": "Broadway Park West (homes & hotel)",
+    "area": "Kerrytown / Lower Town / North Side",
+    "address": "841 Broadway St, Ann Arbor",
+    "lat": 42.2886,
+    "lng": -83.7404,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Mixed-use",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Roxbury Group + Lower Town Riverfront Conservancy",
+    "size": "Townhomes, 90+ condos, hotel, affordable apartments",
+    "summary": "The building side of Broadway Park West. It includes townhomes and condos, a hotel, a restaurant and commercial space, plus an affordable housing building.",
+    "plain_language": "The Planning Commission approved the affordable housing portion in August 2025. The condos and hotel sit next to it on land cleaned up from industrial use.",
+    "notice_text": "",
+    "existing": {
+      "use": "Former manufactured gas plant site (cleaned up)",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Condos, townhomes, hotel and affordable apartments",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-08",
+        "label": "Affordable housing portion approved"
+      },
+      {
+        "date": "TBD",
+        "label": "Construction of homes and hotel"
+      }
+    ],
+    "documents": [
+      {
+        "title": "EGLE announcement",
+        "url": "https://www.michigan.gov/egle/newsroom/press-releases/2025/08/28/ann-arbor"
+      },
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2025-08-20/ann-arbor-planning-commission-approves-broadway-park-west-housing-project"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "village-of-ann-arbor",
+    "name": "The Village of Ann Arbor",
+    "area": "Kerrytown / Lower Town / North Side",
+    "address": "Pontiac Trail near Dhu Varren Rd, Ann Arbor",
+    "lat": 42.308,
+    "lng": -83.733,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Robertson Brothers Homes",
+    "size": "613 townhomes and apartments",
+    "summary": "A large all-electric neighborhood of 600+ townhomes and apartments on a former landfill site on the north side.",
+    "plain_language": "All homes are market-rate. The developer is paying toward a roundabout at Pontiac Trail and Dhu Varren. Revised plans earned conditional approval in May 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "Former landfill and open land",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Townhomes and apartments",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2023-01",
+        "label": "Land annexed into the city"
+      },
+      {
+        "date": "2026-05",
+        "label": "Planning Commission approved revised site plan (613 units)"
+      },
+      {
+        "date": "2026-12-07",
+        "label": "City Council: development agreement amendment"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor: 1710 Dhu Varren",
+        "url": "https://engage.a2gov.org/1710-dhu-varren-development"
+      },
+      {
+        "title": "WEMU: 2026 approval",
+        "url": "https://www.wemu.org/wemu-news/2026-05-27/ann-arbor-housing-project-changes-earn-conditional-approval"
+      },
+      {
+        "title": "WEMU: 2023 plan",
+        "url": "https://www.wemu.org/wemu-news/2023-03-10/more-apartments-added-to-planned-village-of-ann-arbor-housing-development"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "um-hotel-conference",
+    "name": "U-M Hotel & Conference Center (planned)",
+    "area": "North Campus / Plymouth Rd",
+    "address": "Huron Pkwy & Plymouth Rd (SW corner), Ann Arbor",
+    "lat": 42.3005,
+    "lng": -83.7,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Hotel",
+    "status": "Long-range plan",
+    "outside_city": false,
+    "university_project": true,
+    "developer": "University of Michigan",
+    "size": "Hotel + conference center (size TBD)",
+    "summary": "U-M's Campus Plan 2050 envisions an on-campus hotel and conference center as the gateway to a new North Campus Innovation District.",
+    "plain_language": "This is a long-range idea, not an approved building. It would host national research conferences. As a U-M project, it wouldn't need city zoning approval.",
+    "notice_text": "",
+    "existing": {
+      "use": "Parking and open land near NCRC",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Hotel and conference center",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2024-09",
+        "label": "Concept in Campus Plan 2050"
+      },
+      {
+        "date": "TBD",
+        "label": "Approval and design"
+      }
+    ],
+    "documents": [
+      {
+        "title": "U-M Campus Plan 2050: Innovation District",
+        "url": "https://campusplan2050.umich.edu/plans-and-maps/north-campus/innovation-district"
+      },
+      {
+        "title": "Campus Plan 2050 update",
+        "url": "https://campusplan2050.umich.edu/updates/hotel-and-conference-center"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "briarwood-redevelopment",
+    "name": "Briarwood Mall Redevelopment",
+    "area": "South State / Briarwood / Eisenhower",
+    "address": "Former Sears, Briarwood Mall, Ann Arbor",
+    "lat": 42.2412,
+    "lng": -83.743,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Luxury apartments",
+    "status": "Under construction",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Hines + Simon Property Group",
+    "size": "4 stories · 370 apartments + grocery + retail",
+    "summary": "The old Sears store at Briarwood was torn down for a 370-unit luxury apartment community, a Harvest Market grocery, new shops and an outdoor plaza.",
+    "plain_language": "The developers themselves call it Class-A luxury housing, so it's tagged luxury. It's the first big step in turning the mall area into a neighborhood people live in. A Dick's Sporting Goods was also approved next door. Construction was scheduled to wrap up in summer 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "Former Sears anchor store (demolished)",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Luxury apartments, grocery and retail",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2023-12",
+        "label": "City Council approval"
+      },
+      {
+        "date": "2024-09",
+        "label": "Groundbreaking"
+      },
+      {
+        "date": "2026 (summer)",
+        "label": "Expected completion"
+      }
+    ],
+    "documents": [
+      {
+        "title": "REjournals: groundbreaking",
+        "url": "https://rejournals.com/hines-simon-break-ground-on-luxury-residential-community-in-ann-arbor/"
+      },
+      {
+        "title": "Multi-Housing News",
+        "url": "https://www.multihousingnews.com/luxury-apartments-to-rise-at-the-site-of-former-sears-store/"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "arbor-south",
+    "name": "Arbor South",
+    "area": "South State / Briarwood / Eisenhower",
+    "address": "2845 S. State St, Ann Arbor",
+    "lat": 42.2375,
+    "lng": -83.7398,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Mixed-use",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Oxford Companies + Crawford Hoying",
+    "size": "20 acres · 1,000+ homes · 100,000 sq ft commercial",
+    "summary": "A 20-acre walkable neighborhood on South State with more than 1,000 apartments and condos, over 200 affordable units, and ground-floor shops.",
+    "plain_language": "It's backed by the largest brownfield tax-recapture plan in city and county history, which lets the developer use future taxes to pay for cleaning up the site. The affordable units are a partnership with the Ann Arbor Housing Commission. Construction is expected to begin in 2027.",
+    "notice_text": "",
+    "existing": {
+      "use": "Office and commercial buildings with surface parking",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Mixed-use neighborhood",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "TC1 (Transit Corridor)",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2026-02",
+        "label": "Council approved development agreement"
+      },
+      {
+        "date": "2026-09",
+        "label": "Final state approval"
+      },
+      {
+        "date": "2027",
+        "label": "Construction expected to begin"
+      }
+    ],
+    "documents": [
+      {
+        "title": "REjournals: state approval",
+        "url": "https://rejournals.com/ann-arbors-arbor-south-mixed-use-community-earns-final-state-approval/"
+      },
+      {
+        "title": "City of Ann Arbor",
+        "url": "https://www.a2gov.org/news/posts/new-development-proposed-to-bring-200plus-affordable-housing-units-sustainability-features-to-ann-arbor/"
+      },
+      {
+        "title": "Council action (Legistar)",
+        "url": "https://a2gov.legistar.com/gateway.aspx/matter.aspx?key=38189"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "varsity-drive",
+    "name": "Varsity Drive Housing",
+    "area": "South State / Briarwood / Eisenhower",
+    "address": "Varsity Dr north of Ellsworth Rd, Ann Arbor",
+    "lat": 42.2365,
+    "lng": -83.729,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Umlor Group + Prime Development Group",
+    "size": "2 four-story buildings · 50 one-bedroom apartments",
+    "summary": "One of the first housing rezonings under Ann Arbor's new Comprehensive Land Use Plan.",
+    "plain_language": "The 1.25-acre parcel would switch from limited industrial to housing. The developers agreed to build a sidewalk to Ellsworth so residents can reach the bus. The Planning Commission recommended the rezoning in May 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "Light industrial / office area",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "New housing",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2026-05",
+        "label": "Planning Commission recommended rezoning"
+      }
+    ],
+    "documents": [
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2026-05-12/proposed-ann-arbor-housing-development-one-of-the-first-under-new-clup"
+      },
+      {
+        "title": "City Council legislation (Legistar)",
+        "url": "https://a2gov.legistar.com/gateway.aspx/matter.aspx?key=38998"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "2424-e-stadium",
+    "name": "2424 E. Stadium (former University Inn)",
+    "area": "East Side: Packard / Washtenaw",
+    "address": "2424 E. Stadium Blvd, Ann Arbor",
+    "lat": 42.2553,
+    "lng": -83.7165,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Luxury apartments",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Stadium Investors 1 LLC",
+    "size": "6 stories · ~307 units + townhomes",
+    "summary": "A six-story apartment building plus townhomes on the old University Inn site next to Trader Joe's, just west of the Stadium/Washtenaw split.",
+    "plain_language": "Local news described these as high-end apartments, so they're tagged luxury. Eleven landmark trees would be removed and replaced. The Planning Commission approved it in July 2026, and the plan then went to City Council.",
+    "notice_text": "",
+    "existing": {
+      "use": "Former University Inn motel",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Six-story apartments and townhomes",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "TC1 (Transit Corridor)",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2026-07",
+        "label": "Planning Commission approval"
+      },
+      {
+        "date": "TBD",
+        "label": "City Council final approval"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor project page",
+        "url": "https://engage.a2gov.org/2424-e-stadium-residential-development"
+      },
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2026-07-23/ann-arbor-planning-commission-approves-redevelopment-for-old-university-inn-site"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "2525-aa-saline",
+    "name": "The Crescent (2525 Ann Arbor-Saline Rd)",
+    "area": "West Side: Jackson / Stadium / Maple",
+    "address": "2525 Ann Arbor-Saline Rd, Ann Arbor",
+    "lat": 42.2482,
+    "lng": -83.769,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Private developer",
+    "size": "7 stories · 287 units (new plan)",
+    "summary": "A vacant lot next to Cranbrook Village shopping center. A five-story, 262-unit plan was approved earlier, and a new seven-story, 287-unit plan has been filed.",
+    "plain_language": "The lot has been empty since at least 1947. The new, larger plan is under city review.",
+    "notice_text": "",
+    "existing": {
+      "use": "Vacant land",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Seven-story apartment building",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R4E",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-08",
+        "label": "Planning Commission approved rezoning"
+      },
+      {
+        "date": "2025-10",
+        "label": "City Council approved 262-unit plan"
+      },
+      {
+        "date": "2026",
+        "label": "New 287-unit site plan filed"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor project page",
+        "url": "https://engage.a2gov.org/2525-ann-arbor-saline-road-development"
+      },
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2025-08-06/ann-arbor-planning-commission-approves-new-apartment-rezoning"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "um-los-alamos",
+    "name": "U-M × Los Alamos Research Computing Center",
+    "area": "Nearby (outside Ann Arbor)",
+    "address": "Textile Rd, Ypsilanti Township",
+    "lat": 42.2085,
+    "lng": -83.564,
+    "location_note": "Approximate: Textile Rd site across from the Ford Rawsonville plant",
+    "type": "Data center",
+    "status": "Proposed",
+    "outside_city": true,
+    "university_project": true,
+    "developer": "University of Michigan + Los Alamos National Laboratory",
+    "size": "$1.25 billion · 124 acres + 20-acre substation",
+    "summary": "A $1.25 billion high-performance research computing facility that U-M is building with Los Alamos National Laboratory in Ypsilanti Township.",
+    "plain_language": "U-M says it's a research computing center that will use far less power than a commercial data center. Ypsilanti Township's board formally opposed it, and residents have raised concerns about energy, water, and the lab's weapons work. Because U-M is a public university, it's exempt from township zoning. The site is outside Ann Arbor's city limits.",
+    "notice_text": "",
+    "existing": {
+      "use": "Undeveloped land zoned light industrial",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Research computing center",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2024-12",
+        "label": "Partnership announced"
+      },
+      {
+        "date": "2026-03",
+        "label": "U-M bought 124-acre Textile Rd site"
+      },
+      {
+        "date": "2026-08",
+        "label": "Selected as preferred site"
+      }
+    ],
+    "documents": [
+      {
+        "title": "U-M project FAQ",
+        "url": "https://research.umich.edu/research-at-michigan/lanl-faq/"
+      },
+      {
+        "title": "Michigan Advance",
+        "url": "https://michiganadvance.com/2026/08/12/university-of-michigan-selects-site-for-los-alamos-computing-center/"
+      },
+      {
+        "title": "Ypsilanti Township information",
+        "url": "https://files.ypsitownship.org/government/boards___commissions/board_of_trustees/data_center_information.php"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "saline-the-barn",
+    "name": "Stargate Data Center (\"The Barn\")",
+    "area": "Nearby (outside Ann Arbor)",
+    "address": "Saline Township, Washtenaw County",
+    "lat": 42.183,
+    "lng": -83.82,
+    "location_note": "Approximate: general Saline Township location, not the exact parcel",
+    "type": "Data center",
+    "status": "Under construction",
+    "outside_city": true,
+    "university_project": false,
+    "developer": "Related Digital for Oracle + OpenAI",
+    "size": "1.4 GW · 250 acres · 3 buildings",
+    "summary": "A 1.4-gigawatt AI data center campus being built for Oracle and OpenAI about ten miles southwest of Ann Arbor.",
+    "plain_language": "It's billed as the largest economic project in Michigan history. The township originally voted against rezoning, then settled a lawsuit with the developer. Residents continue to oppose it at township and state utility meetings. It's outside Ann Arbor's city limits.",
+    "notice_text": "",
+    "existing": {
+      "use": "Former farmland",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Hyperscale AI data center",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-10",
+        "label": "Project announced"
+      },
+      {
+        "date": "2026",
+        "label": "Construction underway"
+      }
+    ],
+    "documents": [
+      {
+        "title": "ENR",
+        "url": "https://www.enr.com/articles/63087-record-16b-data-center-project-advances-in-michigan"
+      },
+      {
+        "title": "Spectrum News",
+        "url": "https://spectrumlocalnews.com/mi/michigan/news/2026/08/02/related-digital-saline-township-data-center-construction-progress"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "530-s-division",
+    "name": "530 S. Division Rezoning",
+    "area": "Downtown / Main Street",
+    "address": "530 S. Division St, Ann Arbor",
+    "lat": 42.277,
+    "lng": -83.7425,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Owner-developer (not named)",
+    "size": "Renovated house + new duplex behind it",
+    "summary": "A request to rezone an 8,500 sq ft lot to D1 (Downtown Core), capped at 65 feet, so the owner can turn the house into a duplex and add a second duplex behind it.",
+    "plain_language": "This is a small project, but it shows how downtown zoning is creeping into older house lots. The current zoning allows 4 units with up to 24 unrelated occupants. D1 removes limits on unit and bedroom counts. City Council's first vote is scheduled for Dec. 7, 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "2.5-story house and detached garage",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Two duplexes",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R4C",
+      "proposed_change": "D1 with 65 ft height limit"
+    },
+    "dates": [
+      {
+        "date": "2026-06",
+        "label": "Rezoning application received"
+      },
+      {
+        "date": "2026-10-06",
+        "label": "Planning Commission"
+      },
+      {
+        "date": "2026-12-07",
+        "label": "City Council first reading"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/530-s-division"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "ac-hotel-downtown",
+    "name": "AC Hotel Ann Arbor Downtown",
+    "area": "Downtown / Main Street",
+    "address": "310 E. Huron St, Ann Arbor",
+    "lat": 42.2815,
+    "lng": -83.7455,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Hotel",
+    "status": "Recently completed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "First Martin Corp. + First Hospitality",
+    "size": "6 stories · 139 rooms",
+    "summary": "A new six-story Marriott hotel on East Huron, opened in February 2026.",
+    "plain_language": "It's the first AC Hotel in Ann Arbor. It adds downtown rooms for visitors, game weekends and conferences.",
+    "notice_text": "",
+    "existing": {
+      "use": "Now open",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "139-room hotel",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2026-02-12",
+        "label": "Hotel opened"
+      }
+    ],
+    "documents": [
+      {
+        "title": "DBusiness",
+        "url": "https://www.dbusiness.com/daily-news/new-ac-marriott-hotel-opens-in-downtown-ann-arbor/"
+      },
+      {
+        "title": "Lodging Magazine",
+        "url": "https://lodgingmagazine.com/ac-marriott-hotel-ann-arbor-downtown-opens/"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "1340-n-university-ct",
+    "name": "1340 N. University Court Student Tower",
+    "area": "Central Campus / State St / South U",
+    "address": "1340 N. University Ct (at Geddes Ave), Ann Arbor",
+    "lat": 42.2782,
+    "lng": -83.731,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Student housing",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Development team (J Bradley Moore & Associates, architect)",
+    "size": "Up to 13 stories · 247 units",
+    "summary": "A student high-rise on 11 combined parcels across the street from Forest Hill Cemetery, with 168 car and 150 bike spaces.",
+    "plain_language": "The existing houses would be demolished. The developer is asking for downtown-style D1 zoning, voluntarily capped at 13 stories. It hasn't been scheduled for Planning Commission yet.",
+    "notice_text": "",
+    "existing": {
+      "use": "Houses and small apartment buildings on 11 parcels",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Student apartment tower",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R4C",
+      "proposed_change": "D1 with 13-story limit"
+    },
+    "dates": [
+      {
+        "date": "2026-08",
+        "label": "Area plan received"
+      },
+      {
+        "date": "2026-09-23",
+        "label": "Community meeting"
+      },
+      {
+        "date": "TBD",
+        "label": "Planning Commission"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/1340-n-university-court"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "406-packard",
+    "name": "406 Packard St Student Tower",
+    "area": "Central Campus / State St / South U",
+    "address": "406 Packard St (Packard, Division & Madison), Ann Arbor",
+    "lat": 42.2747,
+    "lng": -83.7432,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Student housing",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named",
+    "size": "16 stories · ~232 units",
+    "summary": "A 16-story student apartment building on six parcels where Packard, Division and Madison meet, with 70 car and about 220 bike spaces.",
+    "plain_language": "This is another tall student building pushing south from campus toward the Old Fourth Ward and Elbel Field area. It needs D1 rezoning first. Planning Commission hasn't scheduled it yet.",
+    "notice_text": "",
+    "existing": {
+      "use": "Six parcels of older buildings",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "16-story student apartments",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R4C",
+      "proposed_change": "D1 with conditions"
+    },
+    "dates": [
+      {
+        "date": "2026-07",
+        "label": "Rezoning and site plan submitted"
+      },
+      {
+        "date": "2026-09-02",
+        "label": "Community meeting"
+      },
+      {
+        "date": "TBD",
+        "label": "Planning Commission"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/406-packard-street"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "1705-washtenaw",
+    "name": "1705 Washtenaw Ave",
+    "area": "Central Campus / State St / South U",
+    "address": "1705 Washtenaw Ave, Ann Arbor",
+    "lat": 42.2717,
+    "lng": -83.7258,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Student housing",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named (J Bradley & Associates, architect)",
+    "size": "4 stories · 39 student units",
+    "summary": "A four-story building with 39 student-focused apartments and 14 parking spaces on Washtenaw near the Hill neighborhood.",
+    "plain_language": "The parcel would be rezoned from two-family to multi-family, capped at 66 feet. It hasn't gone to Planning Commission yet.",
+    "notice_text": "",
+    "existing": {
+      "use": "Existing parcel (details not listed)",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Student apartments",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R2B",
+      "proposed_change": "R4E with 66 ft limit"
+    },
+    "dates": [
+      {
+        "date": "2026-08-18",
+        "label": "Application submitted"
+      },
+      {
+        "date": "2026-09-30",
+        "label": "Community meeting"
+      },
+      {
+        "date": "TBD",
+        "label": "Planning Commission"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/1705-washtenaw-ave"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "805-oxford-sorority",
+    "name": "805 Oxford Rd Sorority House",
+    "area": "Central Campus / State St / South U",
+    "address": "805 Oxford Rd, Ann Arbor",
+    "lat": 42.2714,
+    "lng": -83.7232,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Student housing",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named",
+    "size": "3 stories · 23 bedrooms · 47 beds",
+    "summary": "A new 24,000 sq ft sorority house replacing an existing structure, with a 22-space parking lot.",
+    "plain_language": "Greek housing needs a special exception in this zoning district. The Planning Commission tabled it once, then approved it in May 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "Existing house (to be demolished)",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Sorority house",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R2B (special exception use)",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-10-23",
+        "label": "Community meeting"
+      },
+      {
+        "date": "2026-04-07",
+        "label": "Planning Commission tabled"
+      },
+      {
+        "date": "2026-05-19",
+        "label": "Planning Commission approved"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/805-oxford-road-development"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "kahn-pavilion",
+    "name": "Kahn Health Care Pavilion (U-M Hospital)",
+    "area": "Central Campus / State St / South U",
+    "address": "1315 E. Ann St, Ann Arbor",
+    "lat": 42.284,
+    "lng": -83.7275,
+    "location_note": "Pin placed at approximate site location",
+    "type": "University / institutional",
+    "status": "Recently completed",
+    "outside_city": false,
+    "university_project": true,
+    "developer": "University of Michigan Health",
+    "size": "12 stories · 264 private rooms · 20 operating rooms",
+    "summary": "Michigan Medicine's new $920 million, 12-story hospital next to the Frankel Cardiovascular Center. It opened to patients in November 2025.",
+    "plain_language": "It's the biggest recent building on the medical campus. It focuses on heart, brain, head and neck, and spine care. As a U-M project, it didn't need city zoning approval.",
+    "notice_text": "",
+    "existing": {
+      "use": "Now open",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Inpatient hospital",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2019-12",
+        "label": "Construction began"
+      },
+      {
+        "date": "2025-11-23",
+        "label": "First patients moved in"
+      }
+    ],
+    "documents": [
+      {
+        "title": "U-M Health location page",
+        "url": "https://www.uofmhealth.org/locations-list/d-dan-and-betty-kahn-health-care-pavilion"
+      },
+      {
+        "title": "Becker's Hospital Review",
+        "url": "https://www.beckershospitalreview.com/capital/u-of-michigan-health-opens-920m-hospital-4-notes"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "um-mens-gymnastics",
+    "name": "U-M Men's Gymnastics Training Center",
+    "area": "Central Campus / State St / South U",
+    "address": "Next to Bahna Wrestling Center, Ross Athletic Campus (S. State St)",
+    "lat": 42.266,
+    "lng": -83.742,
+    "location_note": "Pin placed at approximate site location",
+    "type": "University / institutional",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": true,
+    "developer": "U-M Athletics (Integrated Architecture)",
+    "size": "~30,000 sq ft · $29 million",
+    "summary": "A new training center for U-M's 2025 national champion men's gymnastics team. The team currently trains in the Sports Coliseum, which is planned for demolition.",
+    "plain_language": "The Regents approved the architect and early construction contracts in May 2026 on an expedited schedule. It's paid for by the athletic department.",
+    "notice_text": "",
+    "existing": {
+      "use": "Athletic campus land",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Gymnastics training facility",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2026-05-21",
+        "label": "Regents approved architect and early construction contracts"
+      }
+    ],
+    "documents": [
+      {
+        "title": "MGoBlue",
+        "url": "https://mgoblue.com/news/2026/5/21/regents-approve-mens-gymnastics-training-center"
+      },
+      {
+        "title": "U-M AEC project page",
+        "url": "https://umaec.umich.edu/projects/major-projects/new-mens-gymnastics-training-center/"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "vanguard-hotel",
+    "name": "The Vanguard Hotel",
+    "area": "Kerrytown / Lower Town / North Side",
+    "address": "201 Glen Ave, Ann Arbor",
+    "lat": 42.2826,
+    "lng": -83.7395,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Hotel",
+    "status": "Recently completed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Marriott Autograph Collection",
+    "size": "188 rooms · 12,000 sq ft event space",
+    "summary": "An upscale hotel on Glen Avenue near the medical campus and downtown. It opened in May 2025.",
+    "plain_language": "It includes 24 two-bedroom suites and meeting space, which adds conference capacity downtown.",
+    "notice_text": "",
+    "existing": {
+      "use": "Now open",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Hotel",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-05-06",
+        "label": "Hotel opened"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Hospitality Net",
+        "url": "https://www.hospitalitynet.org/announcement/41012442/the-vanguard-hotel-autograph-collection-opens-in-ann-arbor-blending-heritage-and-modern-sophistication"
+      },
+      {
+        "title": "Meetings Michigan",
+        "url": "https://meetingsmags.com/michigan/mi_planning/mi_meeting_notes/ann-arbor-options-expand-the-vanguard/"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "700-n-main",
+    "name": "700 N. Main Apartments",
+    "area": "Kerrytown / Lower Town / North Side",
+    "address": "700 N. Main St, Ann Arbor",
+    "lat": 42.2895,
+    "lng": -83.748,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named (Trowbridge, architect)",
+    "size": "6 stories · 64 units · ~84 parking spaces",
+    "summary": "A six-story building in the North Central neighborhood with two floors of parking under four floors of apartments.",
+    "plain_language": "The developer first asked for commercial zoning. City Council approved residential R4E zoning with conditions in July 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "52,000 sq ft parcel on N. Main",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "64 apartments over parking",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R4C",
+      "proposed_change": "R4E with conditions"
+    },
+    "dates": [
+      {
+        "date": "2025-05",
+        "label": "Rezoning and site plan received"
+      },
+      {
+        "date": "2026-05-05",
+        "label": "Planning Commission recommended approval"
+      },
+      {
+        "date": "2026-07-20",
+        "label": "City Council approved rezoning"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/700-n-main-development"
+      },
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2026-05-06/ann-arbor-planning-commission-approves-rezoning-for-new-housing-complex"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "braun-court",
+    "name": "Braun Court Condos (313 Braun Ct)",
+    "area": "Kerrytown / Lower Town / North Side",
+    "address": "313 Braun Ct, Ann Arbor",
+    "lat": 42.285,
+    "lng": -83.7463,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named (Lorcan O'Herlihy Architects)",
+    "size": "7 stories · 38 condos · 36 parking spaces",
+    "summary": "A seven-story condo building replacing seven houses around historic Braun Court in Kerrytown.",
+    "plain_language": "Braun Court was long the center of Ann Arbor's LGBTQ community. Planning commissioners approved the plan in May 2025 but said they were sad to see that place go.",
+    "notice_text": "",
+    "existing": {
+      "use": "Seven houses around Braun Court",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "38 condominiums",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2024-07-11",
+        "label": "Community meeting"
+      },
+      {
+        "date": "2025-05-06",
+        "label": "Planning Commission approved"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/313-braun-court-development"
+      },
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2025-05-07/ann-arbor-planning-commission-approves-plan-for-braun-court-condos"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "340-depot",
+    "name": "340 Depot St Townhouses",
+    "area": "Kerrytown / Lower Town / North Side",
+    "address": "340 Depot St, Ann Arbor",
+    "lat": 42.2878,
+    "lng": -83.7445,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named",
+    "size": "4 three-story townhouses",
+    "summary": "Four townhouses with garages on Depot Street near the Amtrak station, accessed from the alley.",
+    "plain_language": "It's a small infill project. The rezoning and site plan will go to Planning Commission and City Council together.",
+    "notice_text": "",
+    "existing": {
+      "use": "Small lot (no landmark trees)",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Four townhouses",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "PUD",
+      "proposed_change": "C1B"
+    },
+    "dates": [
+      {
+        "date": "2026-07",
+        "label": "Site plan submitted"
+      },
+      {
+        "date": "2026-09-02",
+        "label": "Community meeting"
+      },
+      {
+        "date": "TBD",
+        "label": "Planning Commission"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/340-depot-rezoning-site-plan"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "721-n-main",
+    "name": "721 N. Main (city-owned site)",
+    "area": "Kerrytown / Lower Town / North Side",
+    "address": "721 N. Main St, Ann Arbor",
+    "lat": 42.2903,
+    "lng": -83.7493,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Affordable housing",
+    "status": "Long-range plan",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "City of Ann Arbor + Ann Arbor Housing Commission",
+    "size": "5.26-acre city site",
+    "summary": "A city-owned site on the north side of downtown, currently used by the Public Services Department, that the city has studied for affordable housing.",
+    "plain_language": "Council directed studies, community engagement and a land division here starting in 2019. We didn't find a selected developer or a building plan.",
+    "notice_text": "",
+    "existing": {
+      "use": "City Public Services parking and buildings",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Possible affordable housing",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2019",
+        "label": "Council directed analysis"
+      },
+      {
+        "date": "2020-2021",
+        "label": "Community engagement"
+      },
+      {
+        "date": "2021",
+        "label": "Council resolution on land division and rezoning"
+      }
+    ],
+    "documents": [
+      {
+        "title": "City of Ann Arbor: 721 N. Main",
+        "url": "https://a2gov.org/departments/Housing/development/Pages/721-N-Main-St.aspx"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "1440-plymouth",
+    "name": "1440 Plymouth Apartments",
+    "area": "North Campus / Plymouth Rd",
+    "address": "1440 Plymouth Rd (access from Jones Dr), Ann Arbor",
+    "lat": 42.2925,
+    "lng": -83.7285,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named",
+    "size": "70 units · 101,290 sq ft over parking",
+    "summary": "A 70-unit apartment building on a parking garage podium, south of Traver Creek, replacing the existing Arbor Springs buildings.",
+    "plain_language": "The site plan was filed in 2024 but hasn't been scheduled for Planning Commission. City Council makes the final decision.",
+    "notice_text": "",
+    "existing": {
+      "use": "Existing Arbor Springs buildings",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "70 apartments",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "Arbor Springs PUD",
+      "proposed_change": "R4E"
+    },
+    "dates": [
+      {
+        "date": "2024-05-01",
+        "label": "Community meeting"
+      },
+      {
+        "date": "2024-06",
+        "label": "Site plan received"
+      },
+      {
+        "date": "TBD",
+        "label": "Planning Commission"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/1440-plymouth-development"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "3420-glazier-way",
+    "name": "3420 Glazier Way Townhomes",
+    "area": "North Campus / Plymouth Rd",
+    "address": "3420 Glazier Way, Ann Arbor",
+    "lat": 42.2965,
+    "lng": -83.688,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named (J Bradley & Associates, architect)",
+    "size": "75 townhomes · 17 buildings · ~8 acres",
+    "summary": "Annexation, rezoning and a site plan for 75 two- and three-bedroom townhomes, with 80% of the site kept as open space.",
+    "plain_language": "Surveyors counted 55 landmark trees, and 25 would be removed. The two wetlands wouldn't be touched. City staff are waiting on a third version of the plans.",
+    "notice_text": "",
+    "existing": {
+      "use": "Wooded land with two wetlands",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "75 townhomes",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": "R4B"
+    },
+    "dates": [
+      {
+        "date": "2026-04",
+        "label": "Application submitted"
+      },
+      {
+        "date": "2026-06-03",
+        "label": "Community meeting"
+      },
+      {
+        "date": "2026-10-14",
+        "label": "Staff review of version 2"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/3420-glazier-way"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "atrium-south",
+    "name": "Atrium South (1000 Victors Way)",
+    "area": "South State / Briarwood / Eisenhower",
+    "address": "1000 Victors Way, Ann Arbor",
+    "lat": 42.2445,
+    "lng": -83.7395,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Mixed-use",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named",
+    "size": "985 apartments · 120-room hotel · 19,550 sq ft retail",
+    "summary": "A huge plan to replace an office park with 985 apartments, a hotel, shops, public open space and two parking garages.",
+    "plain_language": "This is one of the biggest proposals in the city. It's at the area-plan stage, which sets the big picture but doesn't approve construction. No rezoning is needed.",
+    "notice_text": "",
+    "existing": {
+      "use": "One 4-story and four 1-story office buildings",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Apartments, hotel, retail and open space",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2026",
+        "label": "Area plan review complete"
+      },
+      {
+        "date": "TBD",
+        "label": "Planning Commission and City Council"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/1000-victors-way-atrium-south"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "drury-hotel",
+    "name": "Drury Hotel (615 Briarwood Circle)",
+    "area": "South State / Briarwood / Eisenhower",
+    "address": "615 Briarwood Circle, Ann Arbor",
+    "lat": 42.2425,
+    "lng": -83.74,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Hotel",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Drury Hotels",
+    "size": "7 stories · 180 rooms",
+    "summary": "A seven-story, 180-room hotel replacing a vacant former gym at Briarwood Circle and South State.",
+    "plain_language": "It needs three variances from the Zoning Board of Appeals before the Planning Commission makes the final call.",
+    "notice_text": "",
+    "existing": {
+      "use": "Vacant former fitness center",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "180-room hotel",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "TC1",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2024-09-19",
+        "label": "Community meeting"
+      },
+      {
+        "date": "2024-11-01",
+        "label": "Variances requested"
+      },
+      {
+        "date": "TBD",
+        "label": "ZBA and Planning Commission"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/615-briarwood-circle-development"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "3695-s-state",
+    "name": "3695 S. State Affordable Apartments",
+    "area": "South State / Briarwood / Eisenhower",
+    "address": "3695 S. State St, Ann Arbor",
+    "lat": 42.229,
+    "lng": -83.7395,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Affordable housing",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named",
+    "size": "4 stories · 66 units (60% AMI)",
+    "summary": "A four-story building of 66 affordable one- and two-bedroom apartments on a vacant 1.43-acre lot.",
+    "plain_language": "Every unit would be for households earning up to 60% of the area median income. Council approved a tax deal (PILOT) in April 2026 and held its first vote in November. A second vote is still needed.",
+    "notice_text": "",
+    "existing": {
+      "use": "Vacant 1.43-acre site",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "66 affordable apartments",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "Office",
+      "proposed_change": "PUD"
+    },
+    "dates": [
+      {
+        "date": "2025-11",
+        "label": "Applications received"
+      },
+      {
+        "date": "2026-04-06",
+        "label": "Council approved PILOT"
+      },
+      {
+        "date": "2026-09-15",
+        "label": "Planning Commission recommended approval"
+      },
+      {
+        "date": "2026-11-16",
+        "label": "Council first reading"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/3695-s-state-residential-development-lockwood"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "residence-inn-south",
+    "name": "Residence Inn Ann Arbor South",
+    "area": "South State / Briarwood / Eisenhower",
+    "address": "3764 S. State St, Ann Arbor",
+    "lat": 42.227,
+    "lng": -83.7395,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Hotel",
+    "status": "Recently completed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Elite Hospitality",
+    "size": "139 extended-stay rooms",
+    "summary": "A new extended-stay Marriott hotel off I-94, near the airport and Briarwood. It opened in May 2026.",
+    "plain_language": "It's aimed at business travelers and long stays tied to the university and hospitals.",
+    "notice_text": "",
+    "existing": {
+      "use": "Now open",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Extended-stay hotel",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2026-05-08",
+        "label": "Grand opening"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Ann Arbor/Ypsilanti Chamber",
+        "url": "https://business.a2ychamber.org/news/details/residence-inn-ann-arbor-south"
+      },
+      {
+        "title": "Marriott",
+        "url": "https://www.marriott.com/DTWRP"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "home2-suites-south",
+    "name": "Home2 Suites Ann Arbor South",
+    "area": "South State / Briarwood / Eisenhower",
+    "address": "361 W. Eisenhower Pkwy, Ann Arbor",
+    "lat": 42.2435,
+    "lng": -83.749,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Hotel",
+    "status": "Recently completed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Bacall Companies",
+    "size": "115 rooms",
+    "summary": "A new four-story extended-stay Hilton near Briarwood Mall. It opened in 2025.",
+    "plain_language": "It's one of several new hotels clustering around Briarwood and South State.",
+    "notice_text": "",
+    "existing": {
+      "use": "Now open",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Extended-stay hotel",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025",
+        "label": "Hotel opened"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Hilton",
+        "url": "https://www.hilton.com/en/hotels/dtwarht-home2-suites-ann-arbor-south"
+      },
+      {
+        "title": "Serviced Apartment News",
+        "url": "https://servicedapartmentnews.com/?p=5685"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "forbes-sports-medicine",
+    "name": "Forbes Sports Medicine Institute (U-M)",
+    "area": "South State / Briarwood / Eisenhower",
+    "address": "Former Wolverine Tower, S. State St & Eisenhower Pkwy",
+    "lat": 42.2447,
+    "lng": -83.736,
+    "location_note": "Pin placed at approximate site location",
+    "type": "University / institutional",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": true,
+    "developer": "University of Michigan Health",
+    "size": "3 levels · 100,000 sq ft",
+    "summary": "A sports medicine hub with surgery, imaging and rehab under one roof, on the former Wolverine Tower site near the Ross Athletic Campus.",
+    "plain_language": "The Regents approved construction in October 2026. As a U-M project, it doesn't go through city zoning.",
+    "notice_text": "",
+    "existing": {
+      "use": "Former Wolverine Tower office site",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Sports medicine clinic and surgery center",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-09",
+        "label": "Gift announced and institute named"
+      },
+      {
+        "date": "2026-10",
+        "label": "Regents approved construction"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Michigan Medicine",
+        "url": "https://www.michiganmedicine.org/news-release/u-m-board-regents-approves-construction-nathan-and-catherine-forbes-sports-medicine-institute"
+      },
+      {
+        "title": "ClickOnDetroit",
+        "url": "https://www.clickondetroit.com/news/local/2026/10/16/university-of-michigan-approves-new-dollar100m-sports-medicine-institute-in-ann-arbor/"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "2900-s-main",
+    "name": "2900 S. Main Apartments",
+    "area": "South State / Briarwood / Eisenhower",
+    "address": "2900 S. Main St, Ann Arbor",
+    "lat": 42.247,
+    "lng": -83.753,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named",
+    "size": "5 stories (unit count not listed)",
+    "summary": "A five-story apartment building that adds a story to a plan approved in 2024. It needs rezoning from Office to Transit Corridor.",
+    "plain_language": "The Planning Commission recommended approval. City Council still has to vote.",
+    "notice_text": "",
+    "existing": {
+      "use": "Office-zoned parcel",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Five-story apartments",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "Office",
+      "proposed_change": "TC1"
+    },
+    "dates": [
+      {
+        "date": "2025-06-25",
+        "label": "Community meeting"
+      },
+      {
+        "date": "2025-08",
+        "label": "Rezoning and site plan submitted"
+      },
+      {
+        "date": "2026-11-17",
+        "label": "Planning Commission recommended approval"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/2900-s-main-street-expansion"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "2000-s-industrial",
+    "name": "2000 S. Industrial (city-owned site)",
+    "area": "South State / Briarwood / Eisenhower",
+    "address": "2000 S. Industrial Hwy, Ann Arbor",
+    "lat": 42.256,
+    "lng": -83.7335,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Affordable housing",
+    "status": "Long-range plan",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Ann Arbor Housing Commission",
+    "size": "Studied for 50–165 affordable units",
+    "summary": "The Housing Commission's office and maintenance site, which a city study found could hold 50 to 165 affordable apartments.",
+    "plain_language": "Council asked the Housing Commission to pursue affordable housing here in 2019. The site has brownfield issues, including an old underground storage tank. We found no building plan yet.",
+    "notice_text": "",
+    "existing": {
+      "use": "Public services buildings and AAHC offices",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Possible affordable housing + AAHC offices",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2019-11-18",
+        "label": "Council directed AAHC to pursue affordable housing"
+      }
+    ],
+    "documents": [
+      {
+        "title": "City of Ann Arbor: 2000 S. Industrial",
+        "url": "https://a2gov.org/housing-commission/development-of-city-owned-properties-as-affordable-housing/2000-s-industrial-hwy"
+      },
+      {
+        "title": "Council resolution R-19-516",
+        "url": "https://www.a2gov.org:443/departments/Housing/Documents/R-19-516%20Further%20Study%202000%20S.%20Industrial%20%2011.18.2019.pdf"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "gift-of-life",
+    "name": "Gift of Life Michigan Expansion",
+    "area": "South State / Briarwood / Eisenhower",
+    "address": "3861 Research Park Dr, Ann Arbor",
+    "lat": 42.2335,
+    "lng": -83.735,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Office & commercial",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Gift of Life Michigan",
+    "size": "~15,000 sq ft of additions",
+    "summary": "Three additions and renovations at Gift of Life Michigan's headquarters, including a new lab and medical wing and a courtyard plaza.",
+    "plain_language": "The organ and tissue donation organization is expanding at its existing site. The Planning Commission approved it in August 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "Existing office and lab building",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Expanded office, lab and medical space",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2026-02",
+        "label": "Site plan submitted"
+      },
+      {
+        "date": "2026-08-05",
+        "label": "Planning Commission approved with conditions"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/3861-research-park-drive"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "3551-packard",
+    "name": "3551 Packard Affordable Apartments",
+    "area": "East Side: Packard / Washtenaw",
+    "address": "3551 Packard St, Ann Arbor",
+    "lat": 42.2415,
+    "lng": -83.6995,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Affordable housing",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named",
+    "size": "4 stories · 46 units · ~4,000 sq ft retail",
+    "summary": "A four-story building with 46 affordable apartments and ground-floor retail. The existing house on the site stays.",
+    "plain_language": "The site plan has been in review since early 2025 and hasn't been scheduled for Planning Commission. City Council makes the final call.",
+    "notice_text": "",
+    "existing": {
+      "use": "Existing house",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Affordable apartments with retail",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R4A",
+      "proposed_change": "PUD"
+    },
+    "dates": [
+      {
+        "date": "2024-09-25",
+        "label": "Community meeting"
+      },
+      {
+        "date": "2025-02",
+        "label": "Site plan received"
+      },
+      {
+        "date": "TBD",
+        "label": "Planning Commission"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/3551-packard-development"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "the-george-expansion",
+    "name": "The George Expansion",
+    "area": "East Side: Packard / Washtenaw",
+    "address": "2502 Packard St, Ann Arbor",
+    "lat": 42.2505,
+    "lng": -83.713,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Luxury apartments",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Owner of The George (Bowen & Associates, architect)",
+    "size": "46 more units + retail",
+    "summary": "A new building at The George apartment complex adding 46 units and retail space.",
+    "plain_language": "The George markets itself as luxury living, so it's tagged luxury. The city's removal of parking minimums made this addition possible. The Planning Commission approved it in September 2025.",
+    "notice_text": "",
+    "existing": {
+      "use": "Existing 291-unit apartment complex",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "46 more apartments + retail",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-09",
+        "label": "Planning Commission approved"
+      }
+    ],
+    "documents": [
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2025-09-18/ann-arbor-planning-commission-approves-expansion-for-the-george"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "woodbury-gardens",
+    "name": "Woodbury Gardens Expansion",
+    "area": "East Side: Packard / Washtenaw",
+    "address": "1310 Wisteria Dr, Ann Arbor",
+    "lat": 42.256,
+    "lng": -83.73,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Denied or withdrawn",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Woodbury Gardens owner",
+    "size": "3 seven-story buildings · 342 units + 5-level garage",
+    "summary": "A plan to add three seven-story buildings and a parking garage to the Woodbury Gardens complex south of Stadium.",
+    "plain_language": "The Planning Commission first denied it, then recommended it. City Council voted the rezoning down on Oct. 19, 2026. This is a good example of a project that got stopped.",
+    "notice_text": "",
+    "existing": {
+      "use": "41-acre apartment and townhouse complex",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "342 new units in 7-story buildings",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R3, R4 and PL",
+      "proposed_change": "TC1 with height limits"
+    },
+    "dates": [
+      {
+        "date": "2026-01-21",
+        "label": "Planning Commission denied"
+      },
+      {
+        "date": "2026-07-07",
+        "label": "Planning Commission recommended approval"
+      },
+      {
+        "date": "2026-10-19",
+        "label": "City Council denied rezoning"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/1310-wisteria-drive-development"
+      },
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2026-07-08/ann-arbor-planning-commission-endorses-woodbury-gardens-expansion"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "ponds-georgetown",
+    "name": "Ponds at Georgetown Expansion",
+    "area": "East Side: Packard / Washtenaw",
+    "address": "2511 Packard St, Ann Arbor",
+    "lat": 42.2512,
+    "lng": -83.7142,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Denied or withdrawn",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named",
+    "size": "+15 townhouse-style units (119 → 134)",
+    "summary": "A plan to add 15 three-story townhouse units to the existing Ponds at Georgetown complex.",
+    "plain_language": "The developer withdrew the plan in June 2026, before City Council decided.",
+    "notice_text": "",
+    "existing": {
+      "use": "119-unit apartment complex",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "15 more townhouse units",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R4A",
+      "proposed_change": "R4B"
+    },
+    "dates": [
+      {
+        "date": "2025-03-19",
+        "label": "Community meeting"
+      },
+      {
+        "date": "2025-06",
+        "label": "Site plan received"
+      },
+      {
+        "date": "2026-06",
+        "label": "Withdrawn"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/2511-packard-ponds-georgetown"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "1510-e-stadium",
+    "name": "1510 E. Stadium (former Fire Station #2)",
+    "area": "East Side: Packard / Washtenaw",
+    "address": "1510 E. Stadium Blvd, Ann Arbor",
+    "lat": 42.259,
+    "lng": -83.7285,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Affordable housing",
+    "status": "Long-range plan",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Ann Arbor Housing Development Corp.",
+    "size": "Small site (studied for ~8–12 units)",
+    "summary": "A former fire station the city sold to the Housing Commission's nonprofit arm for future affordable housing.",
+    "plain_language": "Council approved the sale in 2024. A city study estimated 8 to 12 units could fit. We found no final building plan.",
+    "notice_text": "",
+    "existing": {
+      "use": "Former Fire Station #2",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Possible affordable housing",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2021",
+        "label": "Council resolution on development"
+      },
+      {
+        "date": "2024",
+        "label": "Council approved sale to AAHDC"
+      }
+    ],
+    "documents": [
+      {
+        "title": "City of Ann Arbor: 1510 E. Stadium",
+        "url": "https://www.a2gov.org/housing-commission/development-of-city-owned-properties-as-affordable-housing/1510-e-stadium-blvd-former-fire-station-2/"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "2285-w-liberty",
+    "name": "2285 W. Liberty Affordable Tower",
+    "area": "West Side: Jackson / Stadium / Maple",
+    "address": "2285 W. Liberty St, Ann Arbor",
+    "lat": 42.2735,
+    "lng": -83.779,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Affordable housing",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Tareen Development Group",
+    "size": "9–12 stories · 343 units (50–70% AMI)",
+    "summary": "A 343-unit, 100% affordable building with studios up to four-bedrooms, a pool, playground, and three levels of parking.",
+    "plain_language": "It's one of the largest affordable projects in the city. Council approved a tax deal (PILOT) in July 2026, and the Planning Commission approved the site plan in September.",
+    "notice_text": "",
+    "existing": {
+      "use": "Existing commercial building (to be demolished)",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Affordable apartments",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "TC1",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2026-01",
+        "label": "Site plan received"
+      },
+      {
+        "date": "2026-07-20",
+        "label": "Council approved PILOT"
+      },
+      {
+        "date": "2026-09-15",
+        "label": "Planning Commission approved"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/2285-w-liberty-st-residential-development"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "union-at-a2",
+    "name": "Union at A2",
+    "area": "West Side: Jackson / Stadium / Maple",
+    "address": "Commerce Dr (behind the W. Stadium post office), Ann Arbor",
+    "lat": 42.268,
+    "lng": -83.7725,
+    "location_note": "Approximate: Commerce Dr behind the W. Stadium post office",
+    "type": "Affordable housing",
+    "status": "Under construction",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "The Annex Group",
+    "size": "250 units · $82 million",
+    "summary": "A 250-unit affordable community for households at or below 70% of area median income, on the former SelectRide site.",
+    "plain_language": "It's billed as one of the largest affordable housing developments in Ann Arbor in 45 years. Ground broke in October 2024, with completion slated for fall 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "Former SelectRide taxi headquarters (vacant since 2015)",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Affordable apartments",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2024-10",
+        "label": "Groundbreaking"
+      },
+      {
+        "date": "2026 (fall)",
+        "label": "Expected completion"
+      }
+    ],
+    "documents": [
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2024-10-30/development-group-breaks-ground-on-ann-arbors-upcoming-housing-complex"
+      },
+      {
+        "title": "Multifamily Affordable Housing",
+        "url": "https://multifamilyaffordablehousing.com/?p=9598"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "hickory-way-iii",
+    "name": "Hickory Way III (1146 S. Maple)",
+    "area": "West Side: Jackson / Stadium / Maple",
+    "address": "1146 S. Maple Rd, Ann Arbor",
+    "lat": 42.269,
+    "lng": -83.7745,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Affordable housing",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Avalon Housing",
+    "size": "4 stories · 39 affordable units",
+    "summary": "A third affordable building next to Avalon Housing's Hickory Way I and II, beside the Hansen Nature Area.",
+    "plain_language": "The land was annexed from Scio Township in 2024 and rezoned in March 2025. It includes community space and barrier-free units.",
+    "notice_text": "",
+    "existing": {
+      "use": "Former township parcel",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Affordable apartments",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "Township",
+      "proposed_change": "PUD"
+    },
+    "dates": [
+      {
+        "date": "2024-11-07",
+        "label": "Council approved annexation"
+      },
+      {
+        "date": "2024-11-19",
+        "label": "Planning Commission approved"
+      },
+      {
+        "date": "2025-03-17",
+        "label": "Council adopted rezoning"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/1146-south-maple"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "3400-dexter",
+    "name": "3400 Dexter Rd Townhomes",
+    "area": "West Side: Jackson / Stadium / Maple",
+    "address": "3400 Dexter Rd (next to M-14), Ann Arbor",
+    "lat": 42.2955,
+    "lng": -83.7985,
+    "location_note": "Approximate: Dexter Rd near M-14",
+    "type": "Market-rate apartments",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named",
+    "size": "30 three-story townhomes",
+    "summary": "Thirty townhomes in seven buildings on about 4 acres next to Arbor Landings, with 2.8 acres of open space and wetlands.",
+    "plain_language": "The land would be annexed from Scio Township. The Planning Commission recommended approval in August 2026, and City Council takes it up in January 2027.",
+    "notice_text": "",
+    "existing": {
+      "use": "Township land with some wetlands",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "30 townhomes",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "Township",
+      "proposed_change": "R4B"
+    },
+    "dates": [
+      {
+        "date": "2025-10-29",
+        "label": "Community meeting"
+      },
+      {
+        "date": "2026-08-05",
+        "label": "Planning Commission recommended approval"
+      },
+      {
+        "date": "2027-01-04",
+        "label": "Council first reading"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/3400-dexter-road-development"
+      },
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2026-08-08/ann-arbor-planning-commission-approves-dexter-rd-development"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "371-scio-church",
+    "name": "371 Scio Church Townhouses",
+    "area": "West Side: Jackson / Stadium / Maple",
+    "address": "371 Scio Church Rd, Ann Arbor",
+    "lat": 42.249,
+    "lng": -83.7525,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named (William R. Curtis Inc.)",
+    "size": "75 townhouses · 12 buildings · 6.3 acres",
+    "summary": "Seventy-five townhouses on four mostly vacant parcels annexed from Pittsfield Township.",
+    "plain_language": "Neighbors asked for more tree screening, a fence and less lighting, and the plan was revised. Council approved the rezoning in July 2025.",
+    "notice_text": "",
+    "existing": {
+      "use": "Mostly vacant parcels and one house",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "75 townhouses",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": "R4E"
+    },
+    "dates": [
+      {
+        "date": "2024-02-22",
+        "label": "Neighbor meeting"
+      },
+      {
+        "date": "2025-02-18",
+        "label": "Annexation to Council"
+      },
+      {
+        "date": "2025-07-21",
+        "label": "Council approved rezoning"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/371-scio-church-development"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "a2clt-wagner",
+    "name": "Land Trust Homes (225 & 235 S. Wagner)",
+    "area": "West Side: Jackson / Stadium / Maple",
+    "address": "225 & 235 S. Wagner Rd, Ann Arbor",
+    "lat": 42.2772,
+    "lng": -83.801,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Affordable housing",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Ann Arbor Community Land Trust",
+    "size": "4 small homes for sale",
+    "summary": "Four small, permanently affordable homes for sale to essential workers of local institutions, on two vacant lots.",
+    "plain_language": "This is a different model of affordable housing: ownership instead of rental. City Council approved the rezoning in July 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "Two vacant lots",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Four affordable for-sale homes",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R1D",
+      "proposed_change": "R2A"
+    },
+    "dates": [
+      {
+        "date": "2026-02",
+        "label": "Application submitted"
+      },
+      {
+        "date": "2026-05-05",
+        "label": "Planning Commission recommended approval"
+      },
+      {
+        "date": "2026-07-20",
+        "label": "Council approved"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/225-235-s-wagner-rez"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "255-s-wagner",
+    "name": "255 S. Wagner Duplex (Land Trust)",
+    "area": "West Side: Jackson / Stadium / Maple",
+    "address": "255 S. Wagner Rd, Ann Arbor",
+    "lat": 42.2762,
+    "lng": -83.801,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Affordable housing",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Ann Arbor Community Land Trust",
+    "size": "1 duplex (2 homes)",
+    "summary": "A second Land Trust request on Wagner Road, this time to rezone a single-family lot for a duplex.",
+    "plain_language": "The request came in November 2026. A community meeting is set for Dec. 17.",
+    "notice_text": "",
+    "existing": {
+      "use": "Single-family-zoned lot",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Duplex",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R1D",
+      "proposed_change": "R2A"
+    },
+    "dates": [
+      {
+        "date": "2026-11",
+        "label": "Rezoning request received"
+      },
+      {
+        "date": "2026-12-17",
+        "label": "Community meeting"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/255-s-wagner-rezoning"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "359-371-s-wagner",
+    "name": "359 & 371 S. Wagner Duplexes",
+    "area": "West Side: Jackson / Stadium / Maple",
+    "address": "359 & 371 S. Wagner Rd, Ann Arbor",
+    "lat": 42.2735,
+    "lng": -83.801,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Approved",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named",
+    "size": "2 two-family homes",
+    "summary": "Two lots rezoned from single-family to two-family so a duplex can go on each.",
+    "plain_language": "This is gentle density on the west side. City Council approved it in May 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "One house and one vacant lot",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Two duplexes",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R1D",
+      "proposed_change": "R2A"
+    },
+    "dates": [
+      {
+        "date": "2025-12",
+        "label": "Rezoning request received"
+      },
+      {
+        "date": "2026-03-03",
+        "label": "Planning Commission recommended approval"
+      },
+      {
+        "date": "2026-05-04",
+        "label": "Council approved"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/359-371-s-wagner-road-rezoning"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "2250-aa-saline",
+    "name": "2250 Ann Arbor-Saline Rd Townhomes",
+    "area": "West Side: Jackson / Stadium / Maple",
+    "address": "2250 Ann Arbor-Saline Rd, Ann Arbor",
+    "lat": 42.2535,
+    "lng": -83.766,
+    "location_note": "Pin placed at approximate site location",
+    "type": "Market-rate apartments",
+    "status": "Proposed",
+    "outside_city": false,
+    "university_project": false,
+    "developer": "Not named",
+    "size": "37 three-story townhomes",
+    "summary": "A 37-unit townhome community with individual garages, built under existing zoning.",
+    "plain_language": "No rezoning is needed. The Planning Commission was scheduled to review it on Dec. 1, 2026.",
+    "notice_text": "",
+    "existing": {
+      "use": "Parcel with existing stormwater infrastructure",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "37 townhomes",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "R4B",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2026-03-26",
+        "label": "Site plan received"
+      },
+      {
+        "date": "2026-12-01",
+        "label": "Planning Commission"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Engage Ann Arbor",
+        "url": "https://engage.a2gov.org/2250-ann-arbor-saline-road"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "augusta-data-center",
+    "name": "Augusta Township Data Center (rejected)",
+    "area": "Nearby (outside Ann Arbor)",
+    "address": "East of Milan, Augusta Township",
+    "lat": 42.095,
+    "lng": -83.65,
+    "location_note": "Approximate: general area bounded by Milan Oakville, Sanford, Arkona and Hitchingham roads",
+    "type": "Data center",
+    "status": "Denied or withdrawn",
+    "outside_city": true,
+    "university_project": false,
+    "developer": "Thor Equities",
+    "size": "$1 billion · 522 acres rezoned",
+    "summary": "A proposed $1 billion hyperscale data center on farmland southeast of Ann Arbor.",
+    "plain_language": "The township board rezoned the land in 2025. Residents forced a referendum, and on Aug. 4, 2026 about 90% of voters rejected the rezoning. It's outside Ann Arbor's city limits.",
+    "notice_text": "",
+    "existing": {
+      "use": "Farmland",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Hyperscale data center",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-07-22",
+        "label": "Township board approved rezoning"
+      },
+      {
+        "date": "2025-08",
+        "label": "Referendum petition filed"
+      },
+      {
+        "date": "2026-08-04",
+        "label": "Voters overturned rezoning"
+      }
+    ],
+    "documents": [
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2026-08-05/augusta-township-voters-overturn-data-center-rezoning"
+      },
+      {
+        "title": "Washtenaw County election results",
+        "url": "https://electionresults.ewashtenaw.org/electionreporting/aug2026/canvassreport284.html"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  },
+  {
+    "id": "york-data-center",
+    "name": "York Township Data Center (paused)",
+    "area": "Nearby (outside Ann Arbor)",
+    "address": "York Township (near Milan)",
+    "lat": 42.115,
+    "lng": -83.71,
+    "location_note": "Approximate: general York Township location; no site has been announced",
+    "type": "Data center",
+    "status": "Proposed",
+    "outside_city": true,
+    "university_project": false,
+    "developer": "Not disclosed",
+    "size": "Possible 1 gigawatt",
+    "summary": "York Township was approached about a possible 1-gigawatt data center, and responded with a moratorium.",
+    "plain_language": "No formal application has been filed. The township adopted a six-month moratorium in early 2026, which can be extended. It's outside Ann Arbor's city limits.",
+    "notice_text": "",
+    "existing": {
+      "use": "Rural land",
+      "photo": ""
+    },
+    "proposed": {
+      "use": "Possible data center",
+      "rendering": ""
+    },
+    "photo_credit": "",
+    "zoning": {
+      "current": "",
+      "proposed_change": ""
+    },
+    "dates": [
+      {
+        "date": "2025-05",
+        "label": "Township approached by developer"
+      },
+      {
+        "date": "2026-02",
+        "label": "Six-month moratorium approved"
+      }
+    ],
+    "documents": [
+      {
+        "title": "Planet Detroit",
+        "url": "https://planetdetroit.org/2025/12/york-township-data-center-concerns/"
+      },
+      {
+        "title": "WEMU",
+        "url": "https://www.wemu.org/wemu-news/2026-02-12/york-township-places-six-month-moratorium-on-data-center-plans"
+      }
+    ],
+    "meetings": "Ann Arbor City Planning Commission and City Council agendas are posted at a2gov.legistar.com. Active private developments are listed on engage.a2gov.org.",
+    "last_checked": "2026-11-30"
+  }
+]
